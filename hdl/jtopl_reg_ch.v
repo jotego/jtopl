@@ -102,6 +102,7 @@ always @(posedge clk, posedge rst) begin
         reg_con   <= 0;
         for( i=0; i<9; i=i+1 ) begin
             reg_block[i] <= 0;
+            reg_fb   [i] <= 0;
             reg_fnum [i] <= 0;
         end
     end else if(cen) begin
